@@ -17,7 +17,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codingSharks/codingSharks/master/assets/separator_minimal.png" alt="Geometric Shark Fin Separator" width="100%" />
+  <img src="https://raw.githubusercontent.com/codingSharks/codingSharks/master/assets/separator_minimal.png" alt="Shark Separator" width="100%" />
 </p>
 
 > *"Magnificent apps which correct your previous console commands."*
