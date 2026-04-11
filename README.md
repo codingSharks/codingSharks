@@ -1,7 +1,8 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Cyber Shark Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/codingSharks/codingSharks/master/assets/banner.png" alt="Cyber Shark Banner" width="100%">
   <br><br>
-  <img src="assets/logo.png" alt="codingSharks Logo" width="120">
+  
+  <img src="https://raw.githubusercontent.com/codingSharks/codingSharks/master/assets/logo.png" alt="codingSharks Logo" width="120">
   
   <h1>Hi there, I'm codingSharks 🦈</h1>
   <p><b>Code. Color. Chaos.</b> | Berlin 📍</p>
@@ -19,7 +20,7 @@
 
 ### 📊 System Status
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codingSharks&show_icons=true&theme=cobalt&hide_border=true&bg_color=0D1117&title_color=00c8ff&icon_color=ff007f" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=codingSharks&show_icons=true&theme=cobalt&hide_border=true&bg_color=0D1117&title_color=00c8ff&icon_color=ff007f&v=1" alt="GitHub Stats" />
 </p>
 
 > *"Magnificent apps which correct your previous console commands."*
