@@ -21,3 +21,5 @@
 </p>
 
 > *"Magnificent apps which correct your previous console commands."*
+
+assets/Gemini_Generated_Image_fr1alvfr1alvfr1a copy Medium.jpeg
