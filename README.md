@@ -4,7 +4,7 @@
 
 <br><br>
 
-# 🦈 Nil Philip Andrä
+# 🦈 NilBerlin
 **Creative Technologist · Music Producer · AI Systems Builder**
 
 Berlin-based. I build apps, tools, and pipelines — then I make music with them.  
