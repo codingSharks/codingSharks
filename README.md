@@ -1,63 +1,46 @@
 <div align="center">
 
-<img src="./assets/Gemini_Generated_Image_op4ixuop4ixuop4i copy Medium.jpeg" alt="Top Jaw" width="100%">
+<img src="assets/nil-omarchy-banner.svg" alt="NIL — independent digital builder" width="100%">
 
-<br><br>
+**INDEPENDENT DIGITAL BUILDER · BERLIN**
 
-# 🦈 NilBerlin
-**Creative Technologist · Music Producer · AI Systems Builder**
+Building at the intersection of **local intelligence, software, sound and visual systems.**
 
-Berlin-based. I build apps, tools, and pipelines — then I make music with them.  
-~40 shipped projects. iOS · macOS · Web · AI. Always local-first, always modular.
+[PROJECTS](#selected-work) · [SYSTEMS](#what-im-building) · [CREATIVE](#outside-the-terminal)
 
-<br>
-
-[![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white)](https://swift.org)
-[![SwiftUI](https://img.shields.io/badge/SwiftUI-0062CC?style=flat-square&logo=apple&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![Claude API](https://img.shields.io/badge/Claude_API-CC785C?style=flat-square&logo=anthropic&logoColor=white)](https://anthropic.com)
-[![Ableton Live](https://img.shields.io/badge/Ableton_Live-000000?style=flat-square&logo=abletonlive&logoColor=white)](https://ableton.com)
-
-<br><br>
+</div>
 
 ---
 
-### 🛠 Selected Projects
+### `01 / SELECTED WORK`
 
-| Project | What it does | Stack |
-|---|---|---|
-| [ForgeBeat](https://github.com/codingSharks/forgebeat) | Browser-based harmonic/MIDI engine for electronic producers | HTML · JS · Web MIDI |
-| [SampleForge](https://github.com/codingSharks/sampleforge) | AI-generated sample pack library with cover art pipeline | Next.js · Supabase · Gemini |
-| [Kosmos & Seele](https://github.com/codingSharks/kosmos-seele) | Bilingual astrology app with psychic placement scoring | HTML · Canvas · JS |
-| [FINISHER](https://github.com/codingSharks/finisher) | DJ mastering web app — true-peak limiting, Berlin Night visuals | HTML · Web Audio API |
-| [RangerView](https://github.com/codingSharks/rangerview) | iOS IP camera viewer | SwiftUI |
-| [MindSight](https://github.com/codingSharks/mindsight) | Meditation & mindfulness app | SwiftUI |
+| Project | Focus |
+|---|---|
+| [M5 Agent Stack](https://github.com/nilsdeutschland-droid/m5-agent-stack) | A local-first multi-agent workstation for Apple Silicon |
+| [Omarchy ODE](https://github.com/nilsdeutschland-droid/omarchy_ODE) | Linux, system design and the Omarchy ecosystem |
+| [Radio Omarchy](https://github.com/nilsdeutschland-droid/radio.omarchy.org) | Sound, community and digital culture |
+| [NIL Techno Lab](https://github.com/codingSharks/nil-techno-lab) | Tools and experiments for electronic music |
+| [TabView](https://github.com/codingSharks/TabView) | Interface and software experiments |
 
-<br><br>
+### `02 / WHAT I'M BUILDING`
+
+- **Local AI** — models, agent workflows, orchestration and automation.
+- **Software** — useful tools, experimental apps and Apple / Linux workflows.
+- **Creative technology** — generative visuals, shaders and visual systems.
+- **Sound** — electronic music, dark techno and audio-led experiments.
+
+### `03 / OUTSIDE THE TERMINAL`
+
+Berlin-based. Curious by default. Interested in the space where engineering meets creative practice.
+
+I prefer building, testing and learning in public over pretending to have everything figured out.
 
 ---
 
-### 📊 The Graph (yes, those are jaws)
+<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=codingSharks&show_icons=true&theme=dark&hide_border=true&bg_color=0d0d0d&title_color=00f5ff&icon_color=ff2d6b&text_color=ffffff" height="150">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codingSharks&layout=compact&theme=dark&hide_border=true&bg_color=0d0d0d&title_color=00f5ff&text_color=ffffff" height="150">
+`CURIOSITY OVER CONVENTION`　·　`SYSTEMS OVER NOISE`
 
-<br><br>
-
----
-
-### 🎵 Also makes music as NIL
-*Dark Indie Dance · Melodic Techno*  
-[Spotify](#) · [SoundCloud](#) · [Instagram](#)
-
-<br><br>
-
-<img src="./assets/Gemini_Generated_Image_a6cogca6cogca6co%20copy%20Medium.jpeg" alt="Green Jaws Bottom" width="100%">
-
-<br>
-
-**[→ Drop into my waters](mailto:your@email.com)**
+<sub>Made in Berlin. Built one experiment at a time.</sub>
 
 </div>
