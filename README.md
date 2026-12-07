@@ -1,39 +1,45 @@
 <div align="center">
 
-<img src="assets/nil-omarchy-banner.svg" alt="NIL — independent digital builder" width="100%">
+<img src="assets/nil-omarchy-banner.svg" alt="NIL — Independent Digital Builder" width="100%">
 
 **INDEPENDENT DIGITAL BUILDER · BERLIN**
 
-Building at the intersection of **local intelligence, software, sound and visual systems.**
+Software, local intelligence and creative systems — built through curiosity, iteration and a healthy disrespect for unnecessary complexity.
 
-[PROJECTS](#selected-work) · [SYSTEMS](#what-im-building) · [CREATIVE](#outside-the-terminal)
+[SELECTED BUILDS](#selected-builds) · [CURRENT FOCUS](#current-focus) · [BEYOND CODE](#beyond-code)
 
 </div>
 
 ---
 
-### `01 / SELECTED WORK`
+### `01 / SELECTED BUILDS`
 
-| Project | Focus |
+| Project | What it explores |
 |---|---|
-| [M5 Agent Stack](https://github.com/nilsdeutschland-droid/m5-agent-stack) | A local-first multi-agent workstation for Apple Silicon |
-| [Omarchy ODE](https://github.com/nilsdeutschland-droid/omarchy_ODE) | Linux, system design and the Omarchy ecosystem |
-| [Radio Omarchy](https://github.com/nilsdeutschland-droid/radio.omarchy.org) | Sound, community and digital culture |
-| [NIL Techno Lab](https://github.com/codingSharks/nil-techno-lab) | Tools and experiments for electronic music |
-| [TabView](https://github.com/codingSharks/TabView) | Interface and software experiments |
+| [NightWatch Pro](https://github.com/codingSharks/sky-w-pro-vercel) | A multi-video UAP analysis pipeline with event detection, timelines and a Supabase-backed workflow. |
+| [M5 Agent Stack](https://github.com/nilsdeutschland-droid/m5-agent-stack) | A local-first multi-agent workstation for Apple Silicon. |
+| [Omarchy ODE](https://github.com/nilsdeutschland-droid/omarchy_ODE) | Linux, system design and the Omarchy ecosystem. |
+| [NIL Techno Lab](https://github.com/codingSharks/nil-techno-lab) | Experiments at the intersection of electronic music and software. |
+| [sharkBLN](https://github.com/codingSharks/sharkBLN) | A playful digital corner for NIL, Picco and the underground collective. |
 
-### `02 / WHAT I'M BUILDING`
+### `02 / CURRENT FOCUS`
 
-- **Local AI** — models, agent workflows, orchestration and automation.
-- **Software** — useful tools, experimental apps and Apple / Linux workflows.
-- **Creative technology** — generative visuals, shaders and visual systems.
-- **Sound** — electronic music, dark techno and audio-led experiments.
+- **Local AI & agents** — local models, orchestration, useful agent workflows and automation.
+- **Product engineering** — experimental apps, interfaces, backend systems and practical tools.
+- **Creative technology** — generative visuals, shaders, audiovisual experiments and digital culture.
+- **Linux & Apple workflows** — making the machine work for the maker, not the other way around.
 
-### `03 / OUTSIDE THE TERMINAL`
+### `03 / HOW I WORK`
 
-Berlin-based. Curious by default. Interested in the space where engineering meets creative practice.
+```text
+OBSERVE  →  QUESTION  →  BUILD  →  BREAK  →  REFINE
+```
 
-I prefer building, testing and learning in public over pretending to have everything figured out.
+I work across disciplines, prototype quickly and learn by making things real. Some projects become tools; others become experiments. Both are useful.
+
+### `04 / BEYOND CODE`
+
+Berlin-based. Electronic music, dark techno, visual systems and the occasional rabbit hole that turns into a project.
 
 ---
 
@@ -41,6 +47,6 @@ I prefer building, testing and learning in public over pretending to have everyt
 
 `CURIOSITY OVER CONVENTION`　·　`SYSTEMS OVER NOISE`
 
-<sub>Made in Berlin. Built one experiment at a time.</sub>
+<sub>Independent by design. Always building. Made in Berlin.</sub>
 
 </div>
